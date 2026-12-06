@@ -1,3 +1,1 @@
-<div align="center">
-  <img src="./dashboard.png" alt="Harsh Kumar GitHub Metrics" width="100%" />
-</div>
+![Metrics](https://github.com/HarshKumar1680/HarshKumar1680/blob/master/github-metrics.svg)
